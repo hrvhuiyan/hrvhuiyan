@@ -1,5 +1,5 @@
 (https://www.facebook.com/photo.php?fbid=112786428515536&set=pb.100093525380067.-2207520000&type=3)
-### Hi there 👋, My name is Harun Or Rashis
+### Hi there 👋, My name is Harun Or Rashid
 #### I am Junior Web Developer & Programmer
 ![I am Junior Web Developer & Programmer]
 
