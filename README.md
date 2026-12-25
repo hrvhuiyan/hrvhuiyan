@@ -1,28 +1,45 @@
-(https://www.facebook.com/photo.php?fbid=112786428515536&set=pb.100093525380067.-2207520000&type=3)
-### Hi there 👋, My name is Harun Or Rashid
-#### I am Junior Web Developer & Programmer
-![I am Junior Web Developer & Programmer]
+# Hi, I'm MD. Harun Or Rashid 👋
 
-I am a highly motivated and eager-to-learn junior web developer with a strong foundation in [list 2-3 key skills e.g., HTML, CSS, JavaScript]. I am passionate about building user-friendly and engaging web experiences and am constantly seeking opportunities to expand my knowledge and contribute to innovative projects.
+**Odoo ERP & IT Support | Data Analyst | Business Intelligence Analyst**
 
-Skills: C / JS / HTML / CSS/DBMS
+Computer Science graduate (Dhaka International University, 2025) working with Odoo ERP operations, POS systems, sales reconciliation, and data analysis. Currently at Cityscape Lifestyle Ltd., supporting live Odoo POS, Inventory, Purchase, and Sales operations across multiple business entities.
 
-- 🔭 I’m currently working on Web developing 
-- 🌱 I’m currently learning Javascript 
-- 👯 I’m looking to collaborate on GitHub 
-- 💬 Ask me about web developing 
-- 📫 How to reach me: hrvhuiyan2@gmail.com 
+- 🔭 Currently working on: Odoo ERP operations, POS reconciliation (Odoo vs 3S), eWallet workflows
+- 🌱 Currently learning: Power BI, Business Analysis, data-driven reporting
+- 💼 Experience: Odoo ERP & IT Support Intern at Cityscape Lifestyle Ltd. (Sep 2026 – Present)
+- 📫 Reach me: hrvhuiyan2@gmail.com | [LinkedIn](https://www.linkedin.com/in/hrv2)
+- 📍 Dhaka, Bangladesh
 
+## 🛠️ Skills
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/hrvhuiyan)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/https://www.facebook.com/harunur.rashid.201527)  
+**ERP & Business Systems**
+Odoo (POS, Inventory, Purchase, Sales, Accounting, Manufacturing/BoM, HR, CRM, Approvals, Loyalty & eWallet) · 3S POS · Multi-company setup · User access & security groups · Data import/export
 
-<a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> 
+**Data Analysis & BI**
+Power BI · Excel · SQL · Python · Dashboard & KPI reporting · Data cleaning & visualisation · Business Analysis (basics)
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=hrvhuiyan)](https://github.com/ryo-ma/github-profile-trophy)
+**Web Development**
+React.js · JavaScript · HTML · CSS · Tailwind CSS · WordPress
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hrvhuiyan)](https://github.com/anuraghazra/github-readme-stats)
+**Tools & Database**
+Git · GitHub · MySQL · Slack · Cisco Packet Tracer
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=hrvhuiyan&show_icons=true)  
+## 🚀 Featured Projects
 
-![GitHub metrics](https://metrics.lecoq.io/hrvhuiyan)  
+- **Sales Manager (Power BI)** — real-time sales analysis dashboard with start/end period analysis
+- **Cricket Match Analyst (Power BI)** — performance metrics analysis tool
+- **AI Logic ERP** — ERP platform with inventory, sales, customer and reporting modules, interactive dashboards and automated KPI reporting
+- **E-Commerce Frontend (React)** — dynamic product listings, filtering and responsive cart
+- **Deepfake Voice Detection (Thesis)** — AI agent using log-Mel spectrograms, LFCC, CQT and raw waveform features for audio authenticity analysis
 
+## 🎓 Education
+
+- B.Sc. in Computer Science & Engineering — Dhaka International University (2025), CGPA 3.68/4.00
+- HSC (Science) — Nowab Foyjunnesa Government College, Laksam (2020), GPA 4.67/5.00
+- SSC (Science) — Laksam Government Pilot High School (2018), GPA 4.67/5.00
+
+## 📜 Certifications
+
+- Excel Essentials for Workplace Productivity — P2E by UNICEF
+- Frontend Development — Coursera
+- JavaScript Programming — Udemy
