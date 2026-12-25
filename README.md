@@ -16,7 +16,7 @@ Computer Science graduate (Dhaka International University, 2025) working with Od
 Odoo (POS, Inventory, Purchase, Sales, Accounting, Manufacturing/BoM, HR, CRM, Approvals, Loyalty & eWallet) · 3S POS · Multi-company setup · User access & security groups · Data import/export
 
 **IT Support & Operations**
-POS terminal setup & troubleshooting · Thermal printer (Epson TM-T81III) & barcode scanner (Zebra DS9308) configuration · Hardware deployment & cabling · IT asset audit & inventory tracking · Network & peripheral support · iPad digital menu management · End-user training & floor support · Shift handover & operations reporting · SSLCOMMERZ payment gateway testing · EBL merchant POS support
+POS terminal setup & troubleshooting · Printer & barcode scanner configuration · Hardware deployment · IT asset audit & inventory tracking · Network & peripheral support · Digital menu management · End-user training & floor support · Operations reporting · Payment gateway testing
 
 **Data Analysis & BI**
 Power BI · Excel · SQL · Python · Dashboard & KPI reporting · Data cleaning & visualisation · Business Analysis (basics)
