@@ -6,7 +6,7 @@ Computer Science graduate (Dhaka International University, 2025) working with Od
 
 - 🔭 Currently working on: Odoo ERP operations, eWallet workflows
 - 🌱 Currently learning: Power BI, Business Analysis, data-driven reporting
-- 💼 Experience: Odoo ERP & IT Support Intern at Cityscape Lifestyle Ltd. (Sep 2026 – Present)
+- 💼 Experience: Odoo ERP & IT Support at Cityscape Lifestyle Ltd. (Sep 2026 – Present)
 - 📫 Reach me: hrvhuiyan2@gmail.com | [LinkedIn](https://www.linkedin.com/in/hrv2)
 - 📍 Dhaka, Bangladesh
 
