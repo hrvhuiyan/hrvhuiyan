@@ -4,7 +4,7 @@
 
 Computer Science graduate (Dhaka International University, 2025) working with Odoo ERP operations, POS systems, sales reconciliation, and data analysis. Currently at Cityscape Lifestyle Ltd., supporting live Odoo POS, Inventory, Purchase, and Sales operations across multiple business entities.
 
-- 🔭 Currently working on: Odoo ERP operations, POS reconciliation (Odoo vs 3S), eWallet workflows
+- 🔭 Currently working on: Odoo ERP operations, eWallet workflows
 - 🌱 Currently learning: Power BI, Business Analysis, data-driven reporting
 - 💼 Experience: Odoo ERP & IT Support Intern at Cityscape Lifestyle Ltd. (Sep 2026 – Present)
 - 📫 Reach me: hrvhuiyan2@gmail.com | [LinkedIn](https://www.linkedin.com/in/hrv2)
@@ -16,7 +16,7 @@ Computer Science graduate (Dhaka International University, 2025) working with Od
 Odoo (POS, Inventory, Purchase, Sales, Accounting, Manufacturing/BoM, HR, CRM, Approvals, Loyalty & eWallet) · 3S POS · Multi-company setup · User access & security groups · Data import/export
 
 **IT Support & Operations**
-POS terminal setup & troubleshooting · Printer & barcode scanner configuration · Hardware deployment · IT asset audit & inventory tracking · Network & peripheral support · Digital menu management · End-user training & floor support · Operations reporting · Payment gateway testing
+POS terminal setup & troubleshooting · Printer & barcode scanner configuration · Hardware deployment · IT asset audit & inventory tracking · Network & peripheral support ·  CC TV monitoring. Digital menu management · End-user training & floor support · Operations reporting · Payment gateway testing . 
 
 **Data Analysis & BI**
 Power BI · Excel · SQL · Python · Dashboard & KPI reporting · Data cleaning & visualisation · Business Analysis (basics)
@@ -25,7 +25,7 @@ Power BI · Excel · SQL · Python · Dashboard & KPI reporting · Data cleaning
 React.js · JavaScript · HTML · CSS · Tailwind CSS · WordPress
 
 **Tools & Database**
-Git · GitHub · MySQL · Slack · Cisco Packet Tracer
+Git · GitHub · MySQL · Slack · Cisco Packet Tracer . PowerBi
 
 ## 🚀 Featured Projects
 
